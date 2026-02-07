@@ -1,0 +1,8 @@
+{
+  "name": "Simple Dev Container",
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+  "forwardPorts": [5000],
+  "postCreateCommand": "pip install flask"
+}
