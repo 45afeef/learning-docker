@@ -1,0 +1,25 @@
+{
+  "name": "Step 03 - DevContainer Basics",
+  "build": {
+    // Located in the same directory where this file exist
+    // Strictly on .devcontainer direcotry
+    "dockerfile": "Dockerfile",
+    // This is not related to above Dockerfile destination
+    // but only seting the context which the docker uses,
+    // This context is used by the Dockerfile when it run the command COPY
+    "context": ".."
+  },
+  // This is the workspace that is defined in the above Dockerfile
+  "workspaceFolder": "/workspace",
+  // This is the ports that are forwarded to host machine from the docker container, either for development or for debugging or both
+  "forwardPorts": [8000, 5678],
+
+  "postCreateCommand": "pip install -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
