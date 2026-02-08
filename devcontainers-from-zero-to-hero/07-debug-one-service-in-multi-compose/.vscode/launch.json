@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Attach to FastAPI Debug Container",
+            "type": "debugpy",
+            // 🔑 Key difference: attach mode, because the debug container is waiting for VS Code.
+            "request": "attach",
+            "connect": {
+                "host": "localhost",
+                "port": 5678
+            },
+            "justMyCode": true
+        }
+    ]
+}

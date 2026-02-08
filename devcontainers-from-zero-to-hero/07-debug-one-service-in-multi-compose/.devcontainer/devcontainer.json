@@ -1,0 +1,27 @@
+{
+    "name": "Multi-Service Debug Dev Container",
+    "dockerComposeFile": [
+        "docker-compose.override.yml"
+    ],
+    "service": "app",
+    "workspaceFolder": "/app",
+    "forwardPorts": [
+        8000,
+        5678
+    ],
+    "portsAttributes": {
+        "8000": {
+            "label": "FastAPI App"
+        },
+        "5678": {
+            "label": "Python Debugger"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python"
+            ]
+        }
+    }
+}
