@@ -23,7 +23,7 @@ Debug code running *inside* Docker using VS Code **Attach Debugger**.
 ```bash
 docker build -t step02 .
 docker run -p 8000:8000 -p 5678:5678 step02
-
+```
 
 ## Steps to Debug
 * Open this folder in VS Code
