@@ -1,0 +1,29 @@
+{
+  "name": "Advanced FastAPI DevContainer",
+  "dockerComposeFile": ["docker-compose.override.yml"],
+  "service": "app",
+  "workspaceFolder": "/app",
+  "forwardPorts": [8000, 5678],
+  "portsAttributes": {
+    "8000": { "label": "FastAPI App" },
+    "5678": { "label": "Python Debugger" }
+  },
+
+  // --- Prebuild config ---
+  // "updateContentCommand": "pip install --no-cache-dir -r requirements.txt",
+  
+  // --- Post-create commands ---
+  // 🔑 Key: postCreateCommand automates initial setup, saving developers from manual steps.
+  "postCreateCommand": "echo 'Container ready!' && uvicorn --help",
+
+  // --- VS Code features ---
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "redhat.vscode-yaml"
+      ]
+    }
+  }
+}
